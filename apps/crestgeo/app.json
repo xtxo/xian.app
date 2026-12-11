@@ -1,0 +1,18 @@
+{
+  "schema_version": "1.0",
+  "name": "CrestGeo",
+  "tagline": "先看中文 AI 助手怎么谈品牌",
+  "description": "作者自荐。帮你检查中文 AI 助手会怎么谈一家店或一个品牌：先看分数和主要发现；完整报告看豆包、DeepSeek、Kimi 等真实回答里有没有提到你、说得对不对、推荐了谁，以及网站信号怎么改。白帽建议，不承诺收录或排名。",
+  "website_url": "https://crestgeo.com",
+  "open_source_url": null,
+  "creator": {
+    "name": "朱剑锋",
+    "url": "https://github.com/sdupig"
+  },
+  "categories": ["ai-tools"],
+  "images": {
+    "cover": "https://crestgeo.com/opengraph-image?6e9e7caadea61234",
+    "screenshots": []
+  },
+  "submitted_via": "github"
+}
